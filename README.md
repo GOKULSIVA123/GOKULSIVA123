@@ -25,5 +25,5 @@ As an aspiring Software Development Engineer still continuously learning and exp
 
 <p align="left">
   <!-- Skill icons with HTML & CSS added -->
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,flask,fastapi,tailwind,mui,mongodb,sqlite,firebase,postman,docker,azure,gcp,cloudflare,clerk,n8n,langchain&theme=light" alt="Gokul Siva Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,react,flask,fastapi,tailwind,mui,postgres,mongodb,sqlite,supabase,git,postman,docker,azure,gcp,cloudflare,ai&theme=light" alt="Gokul Siva Tech Stack" />
 </p>
